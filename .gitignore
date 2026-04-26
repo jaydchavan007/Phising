@@ -1,0 +1,5 @@
+env
+*.env
+*.csv
+*.csv.gz
+evn
